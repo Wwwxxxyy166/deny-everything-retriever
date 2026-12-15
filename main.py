@@ -13,8 +13,8 @@ import os
 import struct
 import zlib
 
-S = 2                      # supersample factor
-LW = LH = 1024             # logical canvas
+S = 2                      # supersample factor (2x, downsampled at the end)
+LW = LH = 1024             # logical canvas, exactly the competition size
 W = H = LW * S             # internal buffer size
 buf = bytearray(W * H * 3)
 OUT = (74, 44, 30, 255)    # warm dark-brown outline used everywhere
